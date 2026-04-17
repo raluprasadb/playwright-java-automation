@@ -1,0 +1,4 @@
+org\qa\opencart\pages\LoginPage.class
+com\qa\opencart\constants\AppConstants.class
+org\qa\opencart\pages\HomePage.class
+org\qa\opencart\factory\PlaywrightFactory.class

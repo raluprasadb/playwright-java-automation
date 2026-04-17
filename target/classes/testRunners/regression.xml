@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Open cart regression suit" verbose="4"
+	thread-count="5" parallel="tests">
+	<parameter name="browser" value="chrome" />
+	<test name="Open cart home page test_ch">
+
+		<classes>
+			<class name="org.qa.opencart.tests.HomePageTest"></class>
+		</classes>
+	</test>
+	<parameter name="browser" value="firefox" />
+	<test name="Open cart login page test_f">
+
+		<classes>
+			<class name="org.qa.opencart.tests.LoginPageTest"></class>
+		</classes>
+	</test>
+	<parameter name="browser" value="edge" />
+	<test name="Open cart home page test_ed">
+
+		<classes>
+			<class name="org.qa.opencart.tests.HomePageTest"></class>
+		</classes>
+	</test>
+	<parameter name="browser" value="chromium" />
+	<test name="Open cart login page test_cm">
+
+		<classes>
+			<class name="org.qa.opencart.tests.LoginPageTest"></class>
+		</classes>
+	</test>
+
+</suite>

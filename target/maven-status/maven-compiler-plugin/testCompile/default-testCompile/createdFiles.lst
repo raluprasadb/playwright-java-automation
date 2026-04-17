@@ -1,0 +1,3 @@
+org\qa\opencart\tests\HomePageTest.class
+org\qa\opencart\base\TestBase.class
+org\qa\opencart\tests\LoginPageTest.class
